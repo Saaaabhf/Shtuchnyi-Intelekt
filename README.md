@@ -9,8 +9,9 @@
 | ЛБ 3 | Навчання без вчителя, метод k-середніх | [LB3_KMeans](LB3_KMeans) |
 | ЛБ 4 | Нейронні мережі, класифікація зображень MNIST | [LB4_Neural_Networks](LB4_Neural_Networks) |
 | ЛБ 5 | Generative AI, локальні LLM з Ollama | [LB5_Ollama](LB5_Ollama) |
+| ЛБ 6 | RAG: Ollama + ChromaDB, власні документи | [LB6_RAG](LB6_RAG) |
 
-Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision, ollama.
+Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision, ollama, chromadb.
 
 Запуск ноутбуків:
 ```
