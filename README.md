@@ -1,2 +1,18 @@
-# Shtuchnyi-Intelekt
-КУІБ-23-2 Тейф 
+# Штучний інтелект
+
+Практичні та лабораторні роботи з дисципліни.
+
+| № | Тема | Папка |
+|---|---|---|
+| ПЗ 1 | Вступ до Data Science (Kaggle DS tutorial, Pokemon) | [PZ1_Data_Science](PZ1_Data_Science) |
+| ПЗ 2 | Вступ до машинного навчання (Melbourne housing) | [PZ2_Machine_Learning](PZ2_Machine_Learning) |
+| ЛБ 3 | Навчання без вчителя, метод k-середніх | [LB3_KMeans](LB3_KMeans) |
+| ЛБ 4 | Нейронні мережі, класифікація зображень MNIST | [LB4_Neural_Networks](LB4_Neural_Networks) |
+
+Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision.
+
+Запуск ноутбуків:
+```
+pip install pandas numpy matplotlib seaborn scikit-learn torch torchvision notebook
+jupyter notebook
+```
