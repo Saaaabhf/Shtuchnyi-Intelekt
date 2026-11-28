@@ -8,8 +8,9 @@
 | ПЗ 2 | Вступ до машинного навчання (Melbourne housing) | [PZ2_Machine_Learning](PZ2_Machine_Learning) |
 | ЛБ 3 | Навчання без вчителя, метод k-середніх | [LB3_KMeans](LB3_KMeans) |
 | ЛБ 4 | Нейронні мережі, класифікація зображень MNIST | [LB4_Neural_Networks](LB4_Neural_Networks) |
+| ЛБ 5 | Generative AI, локальні LLM з Ollama | [LB5_Ollama](LB5_Ollama) |
 
-Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision.
+Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision, ollama.
 
 Запуск ноутбуків:
 ```
