@@ -10,8 +10,9 @@
 | ЛБ 4 | Нейронні мережі, класифікація зображень MNIST | [LB4_Neural_Networks](LB4_Neural_Networks) |
 | ЛБ 5 | Generative AI, локальні LLM з Ollama | [LB5_Ollama](LB5_Ollama) |
 | ЛБ 6 | RAG: Ollama + ChromaDB, власні документи | [LB6_RAG](LB6_RAG) |
+| ЛБ 7 | Agentic AI: SOC-агент на LangGraph + Ollama + RAG | [LB7_SOC_Agent](LB7_SOC_Agent) |
 
-Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision, ollama, chromadb.
+Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision, ollama, chromadb, langgraph, langchain-ollama.
 
 Запуск ноутбуків:
 ```
