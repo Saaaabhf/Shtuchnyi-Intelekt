@@ -1,0 +1,10 @@
+title: RAG-асистент OWASP Cheat Sheet Series
+шпаргалки: усі, authentication, csrf-prevention, input-validation, llm-prompt-injection, logging, password-storage, session-management, sql-injection, xss-prevention
+--- user
+Як безпечно зберігати паролі?
+--- assistant
+[1] Потрібно використовувати сильні, повільні алгоритми хешування, такі як Argon2id, bcrypt або PBKDF2. Додайте унікальний соль до кожного пароля, щоб запобігти використанню таблиць з попередньо обчисленими значеннями, таких як rainbow tables.
+
+**Джерела:**
+- \[1\] [Password Storage Cheat Sheet › Introduction](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction)
+exceptions: 0

@@ -1,0 +1,2 @@
+[1] Потрібно використовувати сильні, повільні алгоритми хешування, такі як Argon2id, bcrypt або PBKDF2. Додайте унікальний сіль до кожного пароля, щоб запобігти використанню таблиць з попередньо обчисленими значеннями.
+[1] Password Storage Cheat Sheet › Introduction: https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#introduction

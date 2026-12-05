@@ -1,0 +1,52 @@
+RAG-асистент OWASP Cheat Sheet Series. Команди: /help, /docs (список шпаргалок), /context (знайдені фрагменти), /exit. Щоб шукати в одній шпаргалці, додайте до запиту @slug.
+
+> Команди: /help, /docs (список шпаргалок), /context (знайдені фрагменти), /exit. Щоб шукати в одній шпаргалці, додайте до запиту @slug.
+
+>   @authentication               Authentication Cheat Sheet
+  @csrf-prevention              Cross-Site Request Forgery Prevention Cheat Sheet
+  @input-validation             Input Validation Cheat Sheet
+  @llm-prompt-injection         LLM Prompt Injection Prevention Cheat Sheet
+  @logging                      Logging Cheat Sheet
+  @password-storage             Password Storage Cheat Sheet
+  @session-management           Session Management Cheat Sheet
+  @sql-injection                SQL Injection Prevention Cheat Sheet
+  @xss-prevention               Cross Site Scripting Prevention Cheat Sheet
+
+> 
+[1] Для встановлення атрибутів cookie сесії необхідно встановити наступні атрибути: `__Host-`, `__Secure-`.
+  [1] Session Management Cheat Sheet › Cookies > Cookie Name Prefixes - https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html#cookie-name-prefixes
+
+> --- [1] session-management:cookie-name-prefixes:0
+Session Management Cheat Sheet | Section: Cookies > Cookie Name Prefixes
+Use cookie name prefixes to bind cookies to security properties at the browser level (RFC 6265bis §4.1.3):
+
+- `__Host-` — the cookie must be set with `Secure`, must not have a `Domain` attribute, and must use `Path=/`. Prevents subdomain forgery and HTTPS downgrade attacks. **Recommended for session IDs.**
+- `__Secure-` — the cookie must be set with `Secure`. Use only when subdomain sharing is required.
+
+Example:
+
+```http
+S
+--- [2] session-management:domain-and-path-attributes:0
+Session Management Cheat Sheet | Section: Cookies > Domain and Path Attributes
+The `Domain` cookie attribute instructs web browsers to only send the cookie to the specified domain and all subdomains. If the attribute is not set, by default the cookie will only be sent to the origin server. The `Path` cookie attribute instructs web browsers to only send the cookie to the specified directory or subdirectories (or paths or resources) within the web application. If the attribute is not set, by defau
+--- [3] session-management:secure-attribute:0
+Session Management Cheat Sheet | Section: Cookies > Secure Attribute
+The `Secure` cookie attribute instructs web browsers to only send the cookie through an encrypted HTTPS (SSL/TLS) connection. This session protection mechanism is mandatory to prevent the disclosure of the session ID through MitM (Man-in-the-Middle) attacks. It ensures that an attacker cannot simply capture the session ID from web browser traffic.
+
+Forcing the web application to only use HTTPS for its communication (even when p
+--- [4] session-management:considerations-when-using-multiple-cookies:0
+Session Management Cheat Sheet | Section: Session ID Life Cycle > Considerations When Using Multiple Cookies
+If the web application uses cookies as the session ID exchange mechanism, and multiple cookies are set for a given session, the web application must verify all cookies (and enforce relationships between them) before allowing access to the user session.
+
+It is very common for web applications to set a user cookie pre-authentication over HTTP to keep track of unauthenticated (or anonymous) 
+--- [5] session-management:samesite-attribute:0
+Session Management Cheat Sheet | Section: Cookies > SameSite Attribute
+The `SameSite` attribute controls whether browsers send a cookie with cross-site requests. `SameSite=Strict` excludes cross-site requests, while `SameSite=Lax` permits top-level cross-site navigations that use safe HTTP methods. Treat `SameSite` as defense in depth against CSRF, not as a replacement for a CSRF token. Session cookies must explicitly set `SameSite=Strict` (preferred) or `SameSite=Lax`. Never use `SameSite=None`
+--- [6] session-management:expire-and-max-age-attributes:0
+Session Management Cheat Sheet | Section: Cookies > Expire and Max-Age Attributes
+Session management mechanisms based on cookies can make use of two types of cookies, non-persistent (or session) cookies, and persistent cookies. If a cookie presents the `Max-Age` (that has preference over `Expires`) or `Expires` attributes, it will be considered a persistent cookie and will be stored on disk by the web browser based until the expiration time.
+
+Use non-persistent cookies when authentication does n
+
+> 

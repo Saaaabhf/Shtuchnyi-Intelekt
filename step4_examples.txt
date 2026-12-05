@@ -1,0 +1,20 @@
+session-management         sim=0.702  Cookies > Cookie Name Prefixes
+session-management         sim=0.685  Cookies > Domain and Path Attributes
+session-management         sim=0.645  Cookies > Secure Attribute
+session-management         sim=0.638  Cookies > Domain and Path Attributes
+session-management         sim=0.636  Cookies > SameSite Attribute
+session-management         sim=0.631  Session ID Life Cycle > Considerations When Using Multiple Cookies
+Найвища схожість: 0.702 (поріг 0.35)
+
+password-storage           sim=0.598  Methods for Enhancing Password Storage > Peppering > Common requirements for peppering strategies
+password-storage           sim=0.579  Methods for Enhancing Password Storage > Peppering > Pre-hashing peppers
+password-storage           sim=0.562  Methods for Enhancing Password Storage > Peppering
+password-storage           sim=0.505  Methods for Enhancing Password Storage > Peppering > Post-hashing peppers
+password-storage           sim=0.387  Methods for Enhancing Password Storage > Salting
+password-storage           sim=0.379  Password Hashing Algorithms > bcrypt > Pre-Hashing Passwords with bcrypt
+Найвища схожість: 0.598 (поріг 0.35)
+
+csrf-prevention            sim=0.722  Introduction
+csrf-prevention            sim=0.685  Introduction
+csrf-prevention            sim=0.681  Introduction
+Найвища схожість: 0.722 (поріг 0.35)
