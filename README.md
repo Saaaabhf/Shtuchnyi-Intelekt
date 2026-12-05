@@ -1,21 +1,40 @@
-# Штучний інтелект
+# RAG-система для кібербезпеки на базі OWASP Cheat Sheet Series
 
-Практичні та лабораторні роботи з дисципліни.
+Локальна RAG-система, яка відповідає на запитання про захист застосунків за шпаргалками OWASP і посилається на джерела.
 
-| № | Тема | Папка |
-|---|---|---|
-| ПЗ 1 | Вступ до Data Science (Kaggle DS tutorial, Pokemon) | [PZ1_Data_Science](PZ1_Data_Science) |
-| ПЗ 2 | Вступ до машинного навчання (Melbourne housing) | [PZ2_Machine_Learning](PZ2_Machine_Learning) |
-| ЛБ 3 | Навчання без вчителя, метод k-середніх | [LB3_KMeans](LB3_KMeans) |
-| ЛБ 4 | Нейронні мережі, класифікація зображень MNIST | [LB4_Neural_Networks](LB4_Neural_Networks) |
-| ЛБ 5 | Generative AI, локальні LLM з Ollama | [LB5_Ollama](LB5_Ollama) |
-| ЛБ 6 | RAG: Ollama + ChromaDB, власні документи | [LB6_RAG](LB6_RAG) |
-| ЛБ 7 | Agentic AI: SOC-агент на LangGraph + Ollama + RAG | [LB7_SOC_Agent](LB7_SOC_Agent) |
+Стек: Python 3.10+, Ollama (LLM `gemma3:4b`, ембединги `bge-m3`), ChromaDB, Streamlit, pytest.
 
-Бібліотеки: pandas, numpy, matplotlib, seaborn, scikit-learn, torch, torchvision, ollama, chromadb, langgraph, langchain-ollama.
+## Структура
 
-Запуск ноутбуків:
 ```
-pip install pandas numpy matplotlib seaborn scikit-learn torch torchvision notebook
-jupyter notebook
+rag_owasp/
+  config.py            налаштування
+  check_env.py         етап 0
+  data/raw/            етап 1: завантажені файли без змін (9 шпаргалок)
+  data/docs/           етап 1: підготовлені Markdown-документи
+  step2_chunk.py       етап 2: чанкінг
+  step3_index.py       етап 3: ChromaDB
+  step4_retrieve.py    етап 4: пошук
+  step5_generate.py    етап 5: генерація
+  step6_app.py         етап 6: CLI
+  web_app.py           етап 6: вебінтерфейс
+  tests/               модульні тести
+  experiments/         самостійні завдання (калібрування порогу, розмір чанків, порівняння LLM)
+```
+
+## Запуск
+
+```
+ollama pull gemma3:4b
+ollama pull bge-m3
+python -m venv .venv
+.venv\Scripts\activate             # Linux: source .venv/bin/activate
+pip install -r requirements.txt
+python check_env.py
+python step2_chunk.py
+python step3_index.py --reset
+python step4_retrieve.py "Як налаштувати атрибути cookie сесії?"
+python step5_generate.py "Як безпечно зберігати паролі?"
+python step6_app.py                # або: streamlit run web_app.py
+python -m pytest -q
 ```
