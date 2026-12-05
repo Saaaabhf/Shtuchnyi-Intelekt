@@ -17,4 +17,4 @@ COLLECTION = os.getenv("COLLECTION", "owasp_cheatsheets")
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "1500"))        # символів
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "200"))   # символів
 TOP_K = int(os.getenv("TOP_K", "6"))
-MIN_SIMILARITY = float(os.getenv("MIN_SIMILARITY", "0.35"))  # відкалібрувати на етапі 4
+MIN_SIMILARITY = float(os.getenv("MIN_SIMILARITY", "0.52"))  # відкалібровано на етапі 4 (results/calibration.md)
